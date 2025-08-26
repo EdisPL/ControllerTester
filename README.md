@@ -1,4 +1,4 @@
-# Simple controller tester
+# Simple game controller tester
 
 Currently only tested on 8BitDo Ultimate 2C.
 
